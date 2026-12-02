@@ -1,4 +1,4 @@
-<img src="./imagemdev.png" width="100%" alt="Banner Thiago Igor">
+<img src="baixados.jpg" width="100%" alt="Banner Thiago Igor">
 
   <h1>Oi , Thiago Igor</h1>
   <h3>Desenvolvedor Full-Stack & Profissional de TI</h3>
