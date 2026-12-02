@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://www.magnific.com/vectors/developer-background" alt="Banner" width="100%" />
+  <img src=""C:\Users\thiag\Downloads\imagemdev.jpg"" alt="Banner" width="100%" />
 
   <h1>Oi 💕, Thiago Igor</h1>
   <h3>Desenvolvedor Full-Stack & Profissional de TI</h3>
