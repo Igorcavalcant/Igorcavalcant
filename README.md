@@ -12,7 +12,7 @@
     <td width="62%" valign="top">
       <h2>📌 Um pouco sobre Mim</h2>
       <p>
-        Sou Thiago Igor, profissional de TI e desenvolvedor web em Manaus, Amazonas, atuando na Aegea Saneamento e à frente da Society Tech. Trabalho com criação e manutenção de aplicações web, bancos de dados e soluções digitais com foco em clareza, desempenho e entrega prática.
+        Prazer! Me chamo Thiago Igor, profissional de TI e desenvolvedor web em Manaus, Amazonas, atuando na Aegea Saneamento e à frente da Society Tech. Trabalho com criação e manutenção de aplicações web, bancos de dados e soluções digitais com foco em clareza, desempenho e entrega prática.
       </p>
       <p>
         Atualmente foco em JavaScript, TypeScript, React, Next.js, Tailwind CSS, Firebase/Supabase e projetos com ESP32.
