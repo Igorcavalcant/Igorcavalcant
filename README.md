@@ -69,12 +69,6 @@ A SaaS project focused on helping small businesses manage clients, projects, sup
 - Software engineering best practices
 - Database design and optimization
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Igorzin559&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Igorzin559&layout=compact&theme=tokyonight)
-
 ## 🚀 My Philosophy
 
 "Technology is not just about writing code. It's about creating solutions that make people's lives easier and businesses more efficient."
