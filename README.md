@@ -19,7 +19,7 @@
       </p>
     </td>
     <td width="38%" align="center" valign="middle">
-      <img src="URL_DA_SUA_IMAGEM_OU_GIF" alt="Ilustração" width="220" />
+      <img src="baixados (1).jpg" alt="Ilustração" width="220" />
     </td>
   </tr>
 </table>
