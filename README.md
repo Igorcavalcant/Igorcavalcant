@@ -1,5 +1,6 @@
-<div align="center">
-  <img src=""C:\Users\thiag\Downloads\imagemdev.jpg"" alt="Banner" width="100%" />
+<div importador de dados="imagem" alinhar="centro">
+  <img importador de dados="imagem" largura="1590" altura="400" src="C:\Users\thiag\Downloads\imagemdev.jpg" />
+</div>
 
   <h1>Oi 💕, Thiago Igor</h1>
   <h3>Desenvolvedor Full-Stack & Profissional de TI</h3>
